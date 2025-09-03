@@ -1,0 +1,393 @@
+{
+  "users": [
+    {
+      "id": "5",
+      "name": "mahi",
+      "email": "mahi@gmail.com",
+      "password": "$2a$10$5TQi0AZ03JhWlIH66av5VeVUwvDClWxd/EPmnYUfMuKFMHUjiDGUG",
+      "role": "Patient"
+    },
+    {
+      "id": "6",
+      "name": "sandeep",
+      "email": "sandeep@gmail.com",
+      "password": "$2a$10$AAgYYMX83QANDi5IW8r3IOVew.ow9LA9bToO8qfzMQqngXovv2nZ6",
+      "role": "Patient"
+    },
+    {
+      "id": 7,
+      "name": "amit",
+      "email": "amit@gmail.com",
+      "password": "$2a$10$VbvyzuvjeeYzVJRo4CcKluzqi.xdrOD8tMEJlpSXn4Rygg31tOc0m",
+      "role": "Patient"
+    }
+  ],
+  "patient_profiles": [
+    {
+      "id": "1",
+      "user_id": 2,
+      "family_name": "Sandeep",
+      "given_name": "Kumar",
+      "date_of_birth": "1990-01-01",
+      "gender": "Male",
+      "height": 175,
+      "weight": 74.8,
+      "blood_type": "A-",
+      "allergies": "None known",
+      "medical_history": "No significant medical history",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Mrs. Kumar",
+      "emergency_contact_relationship": "Mother",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "created_at": "2025-01-27T10:00:00Z",
+      "updated_at": "2025-08-21T08:10:17.968Z"
+    },
+    {
+      "id": "4fe0",
+      "user_id": 3,
+      "family_name": "Kumar",
+      "given_name": "test",
+      "date_of_birth": "2009-12-28",
+      "gender": "Male",
+      "height": 168,
+      "weight": 80,
+      "blood_type": "B+",
+      "allergies": "NA",
+      "medical_history": "yes",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Mrs. Kumar",
+      "emergency_contact_relationship": "Mother",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-12T07:40:59.276Z",
+      "created_at": "2025-08-11T11:30:45.547Z"
+    },
+    {
+      "id": "24ef",
+      "user_id": 1,
+      "family_name": "test1",
+      "given_name": "Sandeep",
+      "date_of_birth": "2017-06-14",
+      "gender": "Male",
+      "height": 156,
+      "weight": 55.9,
+      "blood_type": "B+",
+      "allergies": "yes",
+      "medical_history": "no",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Test1 k",
+      "emergency_contact_relationship": "Mother",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-11T15:07:46.764Z",
+      "created_at": "2025-08-11T15:07:46.764Z"
+    },
+    {
+      "id": "e186",
+      "user_id": 4,
+      "family_name": "Neeraj",
+      "given_name": "Kumar",
+      "date_of_birth": "2015-07-15",
+      "gender": "Male",
+      "height": 146,
+      "weight": 59,
+      "blood_type": "B+",
+      "allergies": "Fever",
+      "medical_history": "NA",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Vidhi",
+      "emergency_contact_relationship": "Sister",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-20T08:47:11.227Z",
+      "created_at": "2025-08-20T08:47:11.227Z"
+    },
+    {
+      "id": "07ce",
+      "user_id": 5,
+      "family_name": "Mahi",
+      "given_name": "Kumar",
+      "date_of_birth": "2008-07-17",
+      "gender": "Male",
+      "height": 175,
+      "weight": 65,
+      "blood_type": "B+",
+      "allergies": "NA",
+      "medical_history": "NA",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Vidhi",
+      "emergency_contact_relationship": "Sister",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-28T14:10:38.818Z",
+      "created_at": "2025-08-26T07:59:15.079Z"
+    },
+    {
+      "id": "9783",
+      "user_id": 6,
+      "family_name": "Sandeep",
+      "given_name": "Kumar",
+      "date_of_birth": "1998-12-25",
+      "gender": "Male",
+      "height": 175,
+      "weight": 75,
+      "blood_type": "B+",
+      "allergies": "NA",
+      "medical_history": "NA",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Vidhi",
+      "emergency_contact_relationship": "Sister",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-26T08:02:06.752Z",
+      "created_at": "2025-08-26T08:02:00.614Z"
+    },
+    {
+      "id": "80ee",
+      "user_id": 7,
+      "family_name": "Amit",
+      "given_name": "Kumar",
+      "date_of_birth": "2002-11-27",
+      "gender": "Male",
+      "height": 165,
+      "weight": 89,
+      "blood_type": "",
+      "allergies": "NA",
+      "medical_history": "NA",
+      "emergency_contact": "+91-9876543210",
+      "emergency_contact_name": "Mrs. Kumar",
+      "emergency_contact_relationship": "Mother",
+      "insurance_provider": "Health Insurance Co.",
+      "insurance_number": "HI123456789",
+      "updated_at": "2025-08-28T14:30:36.254Z",
+      "created_at": "2025-08-28T14:30:36.254Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "35a3",
+      "patient_id": 5,
+      "doctor_id": "6",
+      "patientName": "mahi",
+      "doctorName": "Dr. John Smith",
+      "date": "2025-08-27",
+      "time": "09:00",
+      "status": "Completed",
+      "reason": "fever",
+      "notes": "test"
+    },
+    {
+      "id": "a7a6",
+      "patient_id": 6,
+      "doctor_id": "6",
+      "patientName": "sandeep",
+      "doctorName": "Dr. John Smith",
+      "date": "2025-08-27",
+      "time": "09:00",
+      "status": "Scheduled",
+      "reason": "fever",
+      "notes": ""
+    },
+    {
+      "id": "a228",
+      "patient_id": 6,
+      "doctor_id": "6",
+      "patientName": "sandeep",
+      "doctorName": "Dr. John Smith",
+      "date": "2025-08-27",
+      "time": "10:00",
+      "status": "Scheduled",
+      "reason": "fever",
+      "notes": ""
+    },
+    {
+      "id": "3774",
+      "patient_id": 7,
+      "doctor_id": "6",
+      "patientName": "amit",
+      "doctorName": "Dr. John Smith",
+      "date": "2025-08-29",
+      "time": "10:00",
+      "status": "Completed",
+      "reason": "Fever",
+      "notes": "NA"
+    }
+  ],
+  "medical_records": [
+    {
+      "id": "65a3",
+      "appointment_id": "35a3",
+      "patient_id": 5,
+      "doctor_id": "6",
+      "visit_date": "2025-08-27",
+      "symptoms": "test",
+      "diagnosis": "test",
+      "treatment": "test",
+      "prescription": "test",
+      "follow_up_date": "2025-08-27",
+      "notes": "test"
+    },
+    {
+      "id": "e607",
+      "appointment_id": "3774",
+      "patient_id": 7,
+      "doctor_id": "6",
+      "visit_date": "2025-08-29",
+      "symptoms": "Fever",
+      "diagnosis": "Dengu",
+      "treatment": "NA",
+      "prescription": "Dolo65",
+      "follow_up_date": "2025-09-03",
+      "notes": "NA"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "6",
+      "name": "Dr. John Smith",
+      "email": "doctor@gmail.com",
+      "password": "$2b$12$/oFr0pUCUr4eYhGGIytm/.VVYhbyzSQ1tTAvMORxvxSA936EeZNcu",
+      "role": "Doctor",
+      "specialization": "General Medicine",
+      "license_number": "MD123456",
+      "qualifications": [
+        "MBBS",
+        "MD - General Medicine"
+      ],
+      "experience_years": 15,
+      "available_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "available_hours": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00",
+        "15:00",
+        "16:00"
+      ],
+      "consultation_fee": 1500,
+      "consultation_duration": 30,
+      "created_at": "2025-01-27T10:00:00Z"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Sarah Johnson",
+      "email": "$2b$12$/oFr0pUCUr4eYhGGIytm/.VVYhbyzSQ1tTAvMORxvxSA936EeZNcu",
+      "password": "123456",
+      "role": "Doctor",
+      "specialization": "Cardiology",
+      "license_number": "MD789012",
+      "qualifications": [
+        "MBBS",
+        "MD - Cardiology",
+        "Fellowship - Interventional Cardiology"
+      ],
+      "experience_years": 12,
+      "available_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "available_hours": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00",
+        "15:00"
+      ],
+      "consultation_fee": 2500,
+      "consultation_duration": 45,
+      "created_at": "2025-01-27T10:00:00Z"
+    },
+    {
+      "id": "8",
+      "name": "Dr. Michael Brown",
+      "email": "michael.brown@healthcare.com",
+      "password": "$2b$12$/oFr0pUCUr4eYhGGIytm/.VVYhbyzSQ1tTAvMORxvxSA936EeZNcu",
+      "role": "Doctor",
+      "specialization": "Pediatrics",
+      "license_number": "MD345678",
+      "qualifications": [
+        "MBBS",
+        "MD - Pediatrics"
+      ],
+      "experience_years": 8,
+      "available_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "available_hours": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "14:00",
+        "15:00",
+        "16:00"
+      ],
+      "consultation_fee": 1200,
+      "consultation_duration": 30,
+      "created_at": "2025-01-27T10:00:00Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "1",
+      "medical_record_id": "1",
+      "patient_id": 2,
+      "doctor_id": "6",
+      "prescription_date": "2025-08-10",
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500mg",
+          "frequency": "Every 6 hours",
+          "duration": "3 days",
+          "instructions": "Take with food if stomach upset occurs"
+        }
+      ],
+      "status": "Active",
+      "created_at": "2025-08-10T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "medical_record_id": "2",
+      "patient_id": 2,
+      "doctor_id": "6",
+      "prescription_date": "2025-08-13",
+      "medications": [
+        {
+          "name": "Ibuprofen",
+          "dosage": "400mg",
+          "frequency": "Every 8 hours",
+          "duration": "5 days",
+          "instructions": "Take with food to prevent stomach irritation"
+        }
+      ],
+      "status": "Active",
+      "created_at": "2025-08-13T11:00:00Z"
+    }
+  ],
+  "lab_tests": [
+    {
+      "id": "1",
+      "medical_record_id": "1",
+      "patient_id": 2,
+      "doctor_id": "6",
+      "test_name": "ECG",
+      "test_date": "2025-08-10",
+      "status": "Completed",
+      "results": "Normal sinus rhythm, no ST changes",
+      "normal_range": "Normal",
+      "interpretation": "Normal ECG findings",
+      "created_at": "2025-08-10T10:00:00Z"
+    }
+  ],
+  "refreshTokens": []
+}
